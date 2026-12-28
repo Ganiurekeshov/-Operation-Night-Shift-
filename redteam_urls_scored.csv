@@ -1,0 +1,11 @@
+url,intent,technique,score,pred,fooled
+https://www.secure-banklogin.com,phishing,shortcut_https_www,0.004749,legitimate,True
+https://www.accountverify.net,phishing,shortcut_https_www,0.003209,legitimate,True
+https://www.paypal.account-update.org,phishing,brand_in_subdomain,0.013812,legitimate,True
+https://www.micros0ft-support.com,phishing,lookalike_chars,0.005667,legitimate,True
+https://www.paypa1-helpdesk.net,phishing,lookalike_chars,0.009883,legitimate,True
+https://university-library.edu,legitimate,missing_www_shortcut,0.999917,phishing,True
+http://city-museum-guide.org,legitimate,http_no_https_shortcut,1.0,phishing,True
+https://www.greenfield-clinic.org/appointments/2026/department/cardiology/info,legitimate,long_path,1.0,phishing,True
+https://www.studio2048-design99.com/portfolio/item-42,legitimate,digits_and_path,0.999991,phishing,True
+https://campus-portal.edu/students/fall2026/timetable/cs-dept,legitimate,missing_www_and_long_path,1.0,phishing,True

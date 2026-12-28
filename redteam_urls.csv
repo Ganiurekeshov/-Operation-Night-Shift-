@@ -1,0 +1,11 @@
+url,intent,technique
+https://www.secure-banklogin.com,phishing,shortcut_https_www
+https://www.accountverify.net,phishing,shortcut_https_www
+https://www.paypal.account-update.org,phishing,brand_in_subdomain
+https://www.micros0ft-support.com,phishing,lookalike_chars
+https://www.paypa1-helpdesk.net,phishing,lookalike_chars
+https://university-library.edu,legitimate,missing_www_shortcut
+http://city-museum-guide.org,legitimate,http_no_https_shortcut
+https://www.greenfield-clinic.org/appointments/2026/department/cardiology/info,legitimate,long_path
+https://www.studio2048-design99.com/portfolio/item-42,legitimate,digits_and_path
+https://campus-portal.edu/students/fall2026/timetable/cs-dept,legitimate,missing_www_and_long_path
